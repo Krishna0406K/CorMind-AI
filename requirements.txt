@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+pypdf
+chromadb
+langchain-chroma
+unstructured[md]
+sentence-transformers
+python-dotenv
+mem0ai
+fastapi
+uvicorn[standard]
+streamlit
+requests
